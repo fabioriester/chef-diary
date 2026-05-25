@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chef Diary – Datenschutzerklärung</title>
+  <meta name="description" content="Datenschutzerklärung für die Chef Diary iOS App.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Spare Time Projects</div>
+      <h1>Datenschutzerklärung</h1>
+      <p class="lead">Chef Diary · iOS-App · Stand: Mai 2026</p>
+      <nav class="links">
+        <a href="index.html">Support</a>
+        <a href="#english">English version</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Fabio Riester<br>
+        E-Mail: <a href="mailto:riester.fabio@icloud.com">riester.fabio@icloud.com</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Überblick</h2>
+      <p>
+        Chef Diary speichert deine Rezepte, Kochbücher und Bilder <strong>primär lokal auf deinem Gerät</strong>.
+        Es gibt kein Benutzerkonto und keinen zentralen Server des App-Anbieters für deine Rezeptdaten.
+      </p>
+      <p>
+        Die App nutzt KI-Dienste <strong>nur dann</strong>, wenn du aktiv Inhalte importierst und dafür
+        deinen eigenen OpenAI-API-Schlüssel hinterlegt hast. Optional kann ein eigener Apify-Schlüssel
+        für Social-Media-Importe genutzt werden.
+      </p>
+      <p class="muted">
+        Wir betreiben kein Werbe-Tracking und setzen keine Analytics-SDKs ein.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Welche Daten verarbeitet werden</h2>
+      <ul>
+        <li><strong>Rezeptdaten:</strong> Titel, Zutaten, Schritte, Notizen, Tags, Quellen-URLs</li>
+        <li><strong>Medien:</strong> Fotos, Screenshots, Audioaufnahmen, importierte PDF-Inhalte</li>
+        <li><strong>App-Einstellungen:</strong> Sprache, Onboarding-Status, optional Debug-Einstellungen (nur Entwickler-Builds)</li>
+        <li><strong>API-Schlüssel:</strong> OpenAI- und Apify-Schlüssel, gespeichert im iOS-Schlüsselbund (Keychain)</li>
+        <li><strong>Abonnement-Status:</strong> über Apple StoreKit / deine Apple-ID</li>
+        <li><strong>Teilen-Import:</strong> Inhalte, die du über die Share Extension an die App übergibst</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Lokale Speicherung</h2>
+      <p>
+        Rezepte und Kochbücher werden mit SwiftData auf dem Gerät gespeichert. Bilder liegen im App-Sandbox-Dateisystem.
+        Die Share Extension tauscht Import-Daten über eine App Group mit der Haupt-App aus – ebenfalls nur auf deinem Gerät.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. OpenAI (Import per KI)</h2>
+      <p>
+        Wenn du einen Import startest, sendet die App die von dir bereitgestellten Inhalte (z. B. Text, Bilder,
+        transkribiertes Audio, extrahierte PDF-Seiten) an die OpenAI-API – unter Verwendung <strong>deines eigenen API-Schlüssels</strong>.
+      </p>
+      <p>
+        Der App-Anbieter sieht diese Inhalte nicht und speichert sie nicht auf einem eigenen Server.
+        Es gelten die Datenschutzbestimmungen von OpenAI:
+        <a href="https://openai.com/policies/privacy-policy" rel="noopener">openai.com/policies/privacy-policy</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Apify (optional, Social-Media-Links)</h2>
+      <p>
+        Für Links von unterstützten Plattformen kann optional dein Apify-API-Token genutzt werden,
+        um öffentliche Inhalte abzurufen. Ohne Token versucht die App, wo möglich, direkt über die URL zu laden.
+      </p>
+      <p>
+        Es gelten die Bedingungen von Apify:
+        <a href="https://docs.apify.com/legal/privacy-policy" rel="noopener">docs.apify.com/legal/privacy-policy</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Apple In-App-Käufe</h2>
+      <p>
+        Abonnements werden ausschließlich über Apple abgewickelt. Zahlungsdaten werden von Apple verarbeitet,
+        nicht vom App-Anbieter. Apple kann uns den berechtigten Abo-Status mitteilen, damit die App freigeschaltet wird.
+      </p>
+      <p>
+        Abo verwalten:
+        <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Geräteberechtigungen</h2>
+      <ul>
+        <li><strong>Kamera:</strong> Rezepte abfotografieren</li>
+        <li><strong>Fotos:</strong> Bilder und Videos importieren</li>
+        <li><strong>Mikrofon & Spracherkennung:</strong> Rezepte einsprechen</li>
+      </ul>
+      <p>Berechtigungen kannst du jederzeit in den iOS-Einstellungen widerrufen.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Speicherdauer & Löschung</h2>
+      <p>
+        Daten bleiben auf dem Gerät, bis du sie in der App löschst oder die App deinstallierst.
+        API-Schlüssel kannst du in den Einstellungen entfernen.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>10. Deine Rechte</h2>
+      <p>
+        Du hast nach DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung
+        und Widerspruch. Kontakt: <a href="mailto:riester.fabio@icloud.com">riester.fabio@icloud.com</a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>11. Änderungen</h2>
+      <p>
+        Diese Erklärung kann bei App-Updates angepasst werden. Das Datum oben wird entsprechend aktualisiert.
+      </p>
+    </section>
+
+    <section class="card" id="english">
+      <h2>Privacy Policy (English)</h2>
+      <p><strong>Controller:</strong> Fabio Riester · <a href="mailto:riester.fabio@icloud.com">riester.fabio@icloud.com</a></p>
+      <p>
+        Chef Diary stores recipes, cookbooks, and images <strong>locally on your device</strong>.
+        There is no app-provider account or central recipe server.
+      </p>
+      <p>
+        When you import content, the app may send user-provided data to <strong>OpenAI</strong> using
+        <strong>your own API key</strong>. An optional <strong>Apify</strong> key may be used for supported social links.
+        Subscriptions are handled by <strong>Apple</strong>. We do not use advertising tracking or analytics SDKs.
+      </p>
+      <p>
+        Permissions (camera, photos, microphone, speech recognition) are used only for import features you start.
+        Delete data by removing items in the app or uninstalling the app.
+      </p>
+      <p>
+        Contact for privacy requests:
+        <a href="mailto:riester.fabio@icloud.com">riester.fabio@icloud.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p><a href="index.html">Zurück zum Support</a></p>
+    </footer>
+  </div>
+</body>
+</html>
