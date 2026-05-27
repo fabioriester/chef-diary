@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Scroll and Cook</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.sparetimeprojects.scrollandcook</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>scrollandcook</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Scroll and Cook nutzt die Kamera, damit du Rezepte direkt aus echten Kochbüchern abfotografieren kannst.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Scroll and Cook nutzt das Mikrofon, damit du Rezepte einsprechen und beim Bearbeiten Änderungen direkt diktieren kannst.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Scroll and Cook greift auf deine Fotos zu, um Rezeptbilder, Screenshots oder Koch-Videos zu importieren.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Scroll and Cook erkennt deine Sprache, um Rezepte aus Audio zu erstellen.</string>
+</dict>
+</plist>

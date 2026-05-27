@@ -1,0 +1,64 @@
+{
+  "identifier" : "ScrollAndCook",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_developerTeamID" : "P475BGN392",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "de_DE",
+    "_storefront" : "DEU"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21482945",
+      "localizations" : [
+        {
+          "description" : "Voller Zugang zu Scroll and Cook",
+          "displayName" : "Scroll and Cook Premium",
+          "locale" : "de"
+        }
+      ],
+      "name" : "Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6670123456",
+          "introductoryOffer" : {
+            "internalID" : "6670123457",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3M"
+          },
+          "localizations" : [
+            {
+              "description" : "Voller Zugang zu allen Funktionen von Scroll and Cook",
+              "displayName" : "Scroll and Cook Jahresabo",
+              "locale" : "de"
+            }
+          ],
+          "productID" : "com.sparetimeprojects.scrollandcook.premium.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Premium Yearly",
+          "subscriptionGroupID" : "21482945",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

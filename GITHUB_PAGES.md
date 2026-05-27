@@ -1,4 +1,4 @@
-# GitHub Pages für Chef Diary
+# GitHub Pages für Scroll and Cook
 
 Diese Anleitung richtet die kostenlose Support- und Datenschutz-Website ein.
 
@@ -6,113 +6,65 @@ Diese Anleitung richtet die kostenlose Support- und Datenschutz-Website ein.
 
 | Zweck | URL |
 |---|---|
-| Support (App Store Connect) | `https://DEIN-USERNAME.github.io/chef-diary/` |
-| Datenschutz (Paywall + App Store) | `https://DEIN-USERNAME.github.io/chef-diary/privacy.html` |
-
-Ersetze `DEIN-USERNAME` durch deinen GitHub-Benutzernamen.
+| Support (App Store Connect) | `https://fabioriester.github.io/scroll-and-cook/` |
+| Datenschutz (Paywall + App Store) | `https://fabioriester.github.io/scroll-and-cook/privacy.html` |
 
 ---
 
-## Schritt 1: GitHub-Repository anlegen
+## Schritt 1: GitHub-Repository umbenennen oder neu anlegen
 
-1. Öffne [github.com/new](https://github.com/new)
-2. **Repository name:** `chef-diary` (klein, mit Bindestrich – wichtig für die URL)
-3. **Public** wählen (Pages ist für Public-Repos kostenlos)
-4. **NICHT** „Add a README“ ankreuzen (Projekt existiert schon lokal)
-5. Auf **Create repository** klicken
+**Option A – Repo umbenennen (empfohlen):**
+
+1. [github.com/fabioriester/chef-diary/settings](https://github.com/fabioriester/chef-diary/settings)
+2. **Repository name** → `scroll-and-cook` → Rename
+3. GitHub Pages bleibt aktiv (Ordner `/docs`)
+
+**Option B – Neues Repo** mit Name `scroll-and-cook` anlegen und Code pushen.
 
 ---
 
-## Schritt 2: Projekt mit GitHub verbinden & hochladen
-
-Im Terminal (Pfad anpassen falls nötig):
+## Schritt 2: Code pushen
 
 ```bash
 cd "/Users/fabio/Desktop/WICHTIGES/Privat:Freizeit/Projekte/Vibecoding/Chef Diary/Chef Diary"
 
-# Remote setzen – DEIN-USERNAME ersetzen!
-git remote add origin https://github.com/DEIN-USERNAME/chef-diary.git
-
-git add docs/ Chef\ Diary/Services/SubscriptionProducts.swift GITHUB_PAGES.md
-git commit -m "Add GitHub Pages site for support and privacy policy"
-
-git push -u origin main
-```
-
-Falls `git remote add` fehlschlägt (Remote existiert schon):
-
-```bash
-git remote set-url origin https://github.com/DEIN-USERNAME/chef-diary.git
-git push -u origin main
-```
-
----
-
-## Schritt 3: GitHub Pages aktivieren
-
-1. Auf GitHub: Repository **chef-diary** öffnen
-2. **Settings** → links **Pages**
-3. Unter **Build and deployment**:
-   - **Source:** Deploy from a branch
-   - **Branch:** `main`
-   - **Folder:** `/docs`
-4. **Save** klicken
-5. Nach 1–3 Minuten steht oben die grüne URL, z. B.  
-   `https://dein-username.github.io/chef-diary/`
-
----
-
-## Schritt 4: URL in der App eintragen
-
-In `Chef Diary/Services/SubscriptionProducts.swift` die Zeile anpassen:
-
-```swift
-private static let pagesBase = "https://DEIN-USERNAME.github.io/chef-diary"
-```
-
-Neu bauen und testen: Paywall → „Datenschutz“ sollte die Seite öffnen.
-
----
-
-## Schritt 5: App Store Connect
-
-Diese URLs eintragen:
-
-- **Support-URL:** `https://DEIN-USERNAME.github.io/chef-diary/`
-- **Privacy Policy URL:** `https://DEIN-USERNAME.github.io/chef-diary/privacy.html`
-
----
-
-## Inhalt anpassen
-
-| Datei | Inhalt |
-|---|---|
-| `docs/index.html` | Support, FAQ, Kontakt |
-| `docs/privacy.html` | Datenschutzerklärung (DE + EN) |
-| `docs/assets/style.css` | Layout |
-
-Nach Änderungen:
-
-```bash
-git add docs/
-git commit -m "Update support pages"
+git add -A
+git commit -m "Rename app to Scroll and Cook"
 git push
 ```
 
-GitHub Pages aktualisiert sich automatisch (meist innerhalb einer Minute).
+Falls Remote nach Repo-Umbenennung angepasst werden muss:
+
+```bash
+git remote set-url origin https://github.com/fabioriester/scroll-and-cook.git
+git push
+```
 
 ---
 
-## Prüfen
+## Schritt 3: GitHub Pages prüfen
 
-- [ ] `https://DEIN-USERNAME.github.io/chef-diary/` lädt im Browser
-- [ ] `https://DEIN-USERNAME.github.io/chef-diary/privacy.html` lädt
-- [ ] Links in der App (Paywall) funktionieren auf dem iPhone
-- [ ] URLs in App Store Connect eingetragen
+Settings → Pages → Branch **`main`**, Ordner **`/docs`**
+
+Test:
+- [https://fabioriester.github.io/scroll-and-cook/](https://fabioriester.github.io/scroll-and-cook/)
+- [https://fabioriester.github.io/scroll-and-cook/privacy.html](https://fabioriester.github.io/scroll-and-cook/privacy.html)
+
+---
+
+## App Store Connect
+
+| Feld | Wert |
+|---|---|
+| **App-Name** | Scroll and Cook |
+| **Bundle ID** | `com.sparetimeprojects.scrollandcook` |
+| **SKU** | `scrollandcook` |
+| **Support-URL** | `https://fabioriester.github.io/scroll-and-cook/` |
+| **Privacy URL** | `https://fabioriester.github.io/scroll-and-cook/privacy.html` |
+| **Abo-Produkt-ID** | `com.sparetimeprojects.scrollandcook.premium.yearly` |
 
 ---
 
 ## Optional: Eigene Domain
 
-Später kannst du unter **Pages → Custom domain** z. B. `chefdiary.sparetimeprojects.de` verbinden.
-Dann auch `pagesBase` in der App anpassen.
+Unter **Pages → Custom domain** z. B. `scrollandcook.sparetimeprojects.de` verbinden.

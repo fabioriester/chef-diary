@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Scroll and Cook betreibt KEINERLEI Tracking (kein Analytics-SDK, kein
+	  Crash-Reporter mit User-IDs, kein Werbenetzwerk). Inhalte werden nur
+	  auf Initiative des Nutzers an OpenAI bzw. Apify gesendet, um daraus
+	  Rezepte zu erstellen – das ist „App functionality", kein Tracking.
+	-->
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+
+	<!--
+	  Wir sammeln auf Apple-Geräte-Ebene keine personenbezogenen Daten.
+	  Rezepte, Bilder, Audio etc. werden lokal in SwiftData/Filesystem
+	  gespeichert; an Drittanbieter geht nur das, was der Nutzer aktiv
+	  importiert (Inhalt + ggf. URL), und das wird im Onboarding sowie in
+	  den Einstellungen offengelegt. → Privacy-Section in App-Store-Connect
+	  bitte entsprechend ausfüllen.
+	-->
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
+
+	<!--
+	  Required-Reason APIs nach Apple-Vorgabe (Mai 2024):
+	  - UserDefaults: wird via @AppStorage für Onboarding-Flag benutzt.
+	    Reason CA92.1 = „App functionality requires access".
+	  - File-Timestamp: indirekt über FileManager / Image-Loading. Apple
+	    nennt das in der Liste auf, weil viele Standard-File-APIs intern
+	    Timestamps lesen. Reason C617.1 = „Inside container, app's own data".
+	  - System-Boot-Time / DiskSpace verwenden wir nicht direkt.
+	-->
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
